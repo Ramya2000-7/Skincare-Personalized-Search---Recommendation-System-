@@ -1,0 +1,6 @@
+timestamp,user_id,query,product_id,event_type,dwell_time
+1764177876.6218948,user_1,niacinamide serum for acne,1,click,7.5
+1764178368.9020622,user_1,hydrating gel,1,click,6.0
+1764179330.167295,user_1,niacinamide serum,1,click,7.0
+1764179330.1703491,user_1,niacinamide serum,5,click,6.0
+1764179330.1712792,user_1,hydrating gel for oily skin,1,click,8.0

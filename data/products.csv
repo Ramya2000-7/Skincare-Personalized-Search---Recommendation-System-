@@ -1,0 +1,31 @@
+product_id,brand,name,description,ingredients,skin_type,concerns
+1,BrandA,Hydrating Gel,"Lightweight gel for daily hydration and smooth texture.","water, glycerin, niacinamide",oily;combination;normal,hydration;acne
+2,BrandB,Acne Control Gel,"Targeted treatment gel to reduce pimples and blemishes.","salicylic acid, niacinamide, zinc",oily;acne_prone,acne;oil_control
+3,BrandC,Calming Cream,"Rich cream that soothes and protects dry, sensitive skin.","ceramides, centella asiatica, shea butter",dry;sensitive,redness;barrier_repair
+4,BrandD,Oil-Free Moisturizer,"Non-greasy moisturizer suitable for oily and combination skin.","hyaluronic acid, green tea extract",oily;combination,hydration;oil_control
+5,BrandE,Ultra Rich Night Cream,"Intense overnight moisture for very dry and mature skin.","shea butter, squalane, panthenol",dry;very_dry;mature,hydration;anti_ageing
+6,BrandF,Brightening Serum,"Vitamin C serum to brighten dull skin and reduce pigmentation.","ascorbic acid, ferulic acid, hyaluronic acid",normal;combination;dull,brightening;pigmentation
+7,BrandG,Matte Sunscreen,"Oil-free broad-spectrum SPF 50 with a matte finish.","zinc oxide, niacinamide, aloe vera",oily;combination,oil_control;sun_protection
+8,BrandH,Barrier Repair Lotion,"Restores skin barrier and locks in moisture for sensitive skin.","ceramides, panthenol, allantoin",dry;sensitive;normal,barrier_repair;hydration
+9,BrandI,Retinol Renewal Cream,"Anti-ageing cream that firms skin and reduces fine lines.","retinol, peptides, hyaluronic acid",normal;mature,anti_ageing;firmness
+10,BrandJ,Soothing Gel Cleanser,"Gentle foaming cleanser for acne-prone and oily skin.","salicylic acid, tea tree oil, glycerin",oily;acne_prone;sensitive,acne;oil_control
+11,BrandK,HydraBoost Toner,"Alcohol-free toner for instant hydration.","hyaluronic acid, aloe vera, cucumber extract",dry;normal;combination,hydration;soothing
+12,BrandL,Glow Night Mask,"Overnight mask to revive dull, tired skin and add radiance.","niacinamide, vitamin E, green tea",normal;dull;tired,brightening;hydration
+13,BrandM,Oil Balance Cream,"Mattifying cream to reduce excess shine and keep pores clear.","clay, niacinamide, green tea",oily;combination,oil_control;acne
+14,BrandN,Revive Eye Cream,"Brightens under-eye area and reduces puffiness.","caffeine, peptides, hyaluronic acid",normal;dry;mature,brightening;dark_circles
+15,BrandO,Deep Repair Mask,"Nourishing mask to repair very dry, damaged skin barrier.","shea butter, ceramides, panthenol",dry;very_dry;sensitive,barrier_repair;hydration
+16,BrandP,Daily Exfoliating Toner,"Mild exfoliating toner to smooth rough skin texture.","glycolic acid, lactic acid, aloe vera",oily;combination;normal,exfoliation;brightening
+17,BrandQ,Anti-Redness Serum,"Calms irritated skin and reduces visible redness.","centella asiatica, green tea, panthenol",sensitive;normal,redness;soothing
+18,BrandR,Clarifying Clay Mask,"Detoxifying mask that draws out impurities and tightens pores.","kaolin clay, charcoal, witch hazel",oily;combination,oil_control;acne;detox
+19,BrandS,Hydrating Mist,"Fine facial mist for instant refreshment and glow.","rose water, hyaluronic acid, aloe vera",normal;dry;combination,hydration;soothing
+20,BrandT,Peptide Firming Serum,"Boosts collagen to firm and smooth mature skin.","peptides, niacinamide, vitamin E",mature;normal,firmness;anti_ageing
+21,BrandU,Gentle Cleansing Milk,"Creamy cleanser that removes makeup while nourishing dry skin.","milk proteins, chamomile, panthenol",dry;sensitive,hydration;soothing
+22,BrandV,SPF Moisturizer 50,"Light daily moisturizer with SPF protection.","avobenzone, niacinamide, glycerin",normal;combination;oily,sun_protection;hydration
+23,BrandW,Niacinamide Booster,"Concentrated booster for texture and pore control.","niacinamide, zinc PCA, allantoin",oily;combination,texture;pores;acne
+24,BrandX,Rejuvenating Essence,"Lightweight essence that revitalizes dull and tired skin.","ginseng, niacinamide, hyaluronic acid",normal;dull;tired,brightening;hydration
+25,BrandY,Ultra Calm Serum,"Reduces sensitivity and calms redness-prone skin.","centella asiatica, panthenol, bisabolol",sensitive;normal;dry,redness;barrier_repair
+26,BrandZ,Detox Charcoal Cleanser,"Deep cleanser that purifies pores and removes excess oil.","charcoal, tea tree oil, salicylic acid",oily;acne_prone,detox;acne;oil_control
+27,BrandAA,Overnight Repair Oil,"Facial oil that restores moisture overnight.","rosehip oil, squalane, vitamin E",dry;very_dry;mature,hydration;repair;glow
+28,BrandAB,Matte Finish Moisturizer,"Oil-control moisturizer for long-lasting shine-free hydration.","niacinamide, witch hazel, aloe vera",oily;combination,oil_control;hydration
+29,BrandAC,Youth Defence Cream,"Daily anti-ageing cream with antioxidants.","vitamin C, peptides, hyaluronic acid",normal;mature;dry,anti_ageing;firmness
+30,BrandAD,Aloe Soothing Gel,"Light aloe gel that cools and hydrates irritated skin.","aloe vera, cucumber, allantoin",sensitive;normal;combination,soothing;hydration
